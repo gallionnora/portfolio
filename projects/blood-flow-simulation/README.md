@@ -1,9 +1,9 @@
-# Blood Flow Simulation
+# AVF Flow Simulation and Compliance Chamber
 
-*MATLAB and Simulink*
+*ESC 340 Fluid Mechanics, with Joon Kim and Neola Low | Dec 2026*
 
 ## Overview
-A MATLAB model and simulation of blood flow for use in arteriovenous fistula research.
+Arteriovenous fistula (AVF) simulators often use roller pumps, which add unwanted flow fluctuations. We designed, simulated and tested a compliance chamber to smooth them.
 
 ## Model
 ![Simulink block diagram of the flow model](images/simulink.jpg)
@@ -27,9 +27,16 @@ Combined input flow `Q_in`
 
 Output flow `Q_out`
 
-## Experimental setup
-![Flow experiment setup](images/flow-setup.jpg)
+## Experiment
+We built a rigid chamber from a water bottle and ran a roller pump at 840 mL/min with five different trapped air volumes.
 
-Flow experiment setup
+![Compliance chamber and pump test setup](images/flow-setup.jpg)
+*Compliance chamber and pump test setup*
+
+## Findings
+- In simulation, the chamber smoothed the roller pump fluctuations while keeping the piston pump pulse
+- Measured steady-state pressure (about 120–130 kPa) showed no consistent trend with air volume
+- Measured outlet resistance was 4.5 times the laminar-flow estimate
+- We could not measure the fluctuations directly, so the smoothing is not yet confirmed experimentally
 
 [← Back to portfolio](../../README.md)

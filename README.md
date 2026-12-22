@@ -26,7 +26,7 @@ Mechanical Engineering student with a Bioengineering minor at The Cooper Union (
 |---|---|
 | [![Model diagram](projects/emg-prosthetic-elbow/images/model.jpg)](projects/emg-prosthetic-elbow/README.md) [EMG-Controlled Prosthetic Elbow Model](projects/emg-prosthetic-elbow/README.md) | MATLAB model of a prosthetic elbow driven by EMG signals |
 | [![Flapping-wing toy](projects/flapping-wing-dynamics/images/toy.jpg)](projects/flapping-wing-dynamics/README.md) [Flapping-Wing Dynamics Model](projects/flapping-wing-dynamics/README.md) | Differential algebraic equation model of a flapping-wing toy with drag |
-| [![Flow experiment setup](projects/blood-flow-simulation/images/flow-setup.jpg)](projects/blood-flow-simulation/README.md) [Blood Flow Simulation](projects/blood-flow-simulation/README.md) | Blood flow simulation for arteriovenous fistula research |
+| [![Flow experiment setup](projects/blood-flow-simulation/images/flow-setup.jpg)](projects/blood-flow-simulation/README.md) [AVF Flow Simulation and Compliance Chamber](projects/blood-flow-simulation/README.md) | Simulated and tested a chamber to smooth roller pump flow |
 
 ## Experimental
 
