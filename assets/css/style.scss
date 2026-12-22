@@ -1,0 +1,15 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.page-header {
+  background-color: #1f2a44;
+  background-image: none;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  color: #1f2a44;
+}
