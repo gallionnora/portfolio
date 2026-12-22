@@ -1,29 +1,62 @@
-# Materials and Mechanics Testing
+# Nora Gallion
 
-*Coursework*
+Mechanical Engineering student with a Bioengineering minor at The Cooper Union (expected May 2028).
 
-## Aluminum dogbone (team, materials science)
-Made a mold, cast an aluminum dogbone specimen, and ran hardness and tensile tests, including testing on an Instron machine.
+[Website](https://noralynngallion.wixsite.com/noragallion) · [Email](mailto:nora.lynn.gallion@gmail.com)
 
-![Dogbone tensile test on the Instron](images/dogbone.jpg)
-*Dogbone tensile test on the Instron*
+## Research
 
-## Beam stress analysis
-Combined Instron loading with digital image correlation (DIC) to analyze stress in an aluminum beam.
+| Project | What it is |
+|---|---|
+| [![Instrumented insole](projects/clubfoot-insole/images/insole.jpg)](projects/clubfoot-insole/README.md) [Pressure-Sensing Insole for Clubfoot Braces](projects/clubfoot-insole/README.md) | Instrumented insole that monitors how an infant's brace fits at home |
+| [![Insole-shaped sensor array](projects/plantar-pressure/images/insole-array.jpg)](projects/plantar-pressure/README.md) [Plantar Pressure and Ground Surfaces](projects/plantar-pressure/README.md) | Pressure-sensing array to study how walking surfaces affect the body (in progress) |
 
-![Displacement vs. applied force](images/displacement-force.jpg)
-*Displacement vs. applied force*
+## Design and Build
 
-![DIC displacement and normal stress fields](images/dic.jpg)
-*DIC displacement and normal stress fields*
+| Project | What it is |
+|---|---|
+| [![Frame CAD model](projects/concrete-toboggan/images/cad-frame.jpg)](projects/concrete-toboggan/README.md) [Concrete Toboggan Frame](projects/concrete-toboggan/README.md) | Steel frame design and FEA as Chief Engineer |
+| [![Finished machine](projects/motion-rectifier/images/machine.jpg)](projects/motion-rectifier/README.md) [Physical Motion Rectifier](projects/motion-rectifier/README.md) | Water-based machine that turns variable input speed into constant output speed |
+| [![Finished scale](projects/electronic-scale/images/scale.jpg)](projects/electronic-scale/README.md) [Strain-Gauge Electronic Scale](projects/electronic-scale/README.md) | Wheatstone bridge scale with C++ tare and unit switching |
+| [![Compartment lowered on the metal arm](projects/bioinspired-storage/images/on-arm.jpg)](projects/bioinspired-storage/README.md) [Pelican-Inspired Storage Compartment](projects/bioinspired-storage/README.md) | Compartment modeled on a pelican's gular sac |
 
-## Countermovement jump
-Completed a force-plate-based jump laboratory in biomechanics.
+## Modeling and Simulation
 
-![Ground reaction force for each foot and combined](images/grf.jpg)
-*Ground reaction force for each foot and combined*
+| Project | What it is |
+|---|---|
+| [![Model diagram](projects/emg-prosthetic-elbow/images/model.jpg)](projects/emg-prosthetic-elbow/README.md) [EMG-Controlled Prosthetic Elbow Model](projects/emg-prosthetic-elbow/README.md) | MATLAB model of a prosthetic elbow driven by EMG signals |
+| [![Flapping-wing toy](projects/flapping-wing-dynamics/images/toy.jpg)](projects/flapping-wing-dynamics/README.md) [Flapping-Wing Dynamics Model](projects/flapping-wing-dynamics/README.md) | Differential algebraic equation model of a flapping-wing toy with drag |
+| [![Flow experiment setup](projects/blood-flow-simulation/images/flow-setup.jpg)](projects/blood-flow-simulation/README.md) [Blood Flow Simulation](projects/blood-flow-simulation/README.md) | Blood flow simulation for arteriovenous fistula research |
 
-![Velocity during the jump](images/velocity.jpg)
-*Velocity during the jump*
+## Experimental
 
-[← Back to portfolio](../../README.md)
+| Project | What it is |
+|---|---|
+| [![Cast aluminum dogbone](projects/materials-testing/images/dogbone.jpg)](projects/materials-testing/README.md) [Materials and Mechanics Testing](projects/materials-testing/README.md) | Cast aluminum dogbone, Instron testing, DIC and force-plate labs |
+| [![Figure skating stroke](projects/skating-stroke-analysis/images/tracking.jpg)](projects/skating-stroke-analysis/README.md) [Ice Skating Stroke Analysis](projects/skating-stroke-analysis/README.md) | Kinovea motion tracking comparing figure skating and hockey backgrounds |
+
+## Skills
+
+- **Experimental:** Instron mechanical testing, digital image correlation, force-plate testing, pressure sensing, sensor integration
+- **Design and fabrication:** iterative design, rapid prototyping, 3D printing, metal machining, FEA
+- **Tools:** ANSYS, SolidWorks, Onshape, Climate Studio
+- **Programming:** MATLAB, Python, C++
+
+## Education
+
+**The Cooper Union for the Advancement of Science and Art**, New York, NY
+B.E. Mechanical Engineering, Minor in Bioengineering · GPA 3.951 · Dean's List
+
+## Teaching and Leadership
+
+- President, Tau Beta Pi
+- Math Department Tutor, The Cooper Union (Sep 2025 – Present)
+- Summer STEM Teaching Assistant, Digital Logic Design, 31 students (Jun – Jul 2026)
+- Member: Biomedical Engineering Society, American Society of Mechanical Engineers, Society of Women Engineers
+
+## Awards
+
+- Rising Star Prize, VentureWell DEBUT Challenge (2026)
+- IDC Foundation Scholarship (2026 – 2027)
+- Annual Innovator Scholarship (2024 – 2028)
+- Maxwell Lincer Fellowship (2025)
