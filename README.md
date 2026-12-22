@@ -57,7 +57,7 @@ B.E. Mechanical Engineering, Minor in Bioengineering · GPA 3.951 · Dean's List
 
 ## Teaching and Leadership
 
-- President, Tau Beta Pi
+- President, Tau Beta Pi (Nov 2026 – Present)
 - Math Department Tutor, The Cooper Union (Sep 2025 – Present)
 - Summer STEM Teaching Assistant, Digital Logic Design, 31 students (Jun – Jul 2026)
 - Member: Biomedical Engineering Society, American Society of Mechanical Engineers, Society of Women Engineers
