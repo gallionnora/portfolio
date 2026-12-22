@@ -18,7 +18,7 @@ Mechanical Engineering student with a Bioengineering minor at The Cooper Union (
 | [![Frame CAD model](projects/concrete-toboggan/images/cad-frame.jpg)](projects/concrete-toboggan/README.md) [Concrete Toboggan Frame](projects/concrete-toboggan/README.md) | Steel frame design and FEA as Chief Engineer |
 | [![Finished machine](projects/motion-rectifier/images/machine.jpg)](projects/motion-rectifier/README.md) [Physical Motion Rectifier](projects/motion-rectifier/README.md) | Water-based machine that turns variable input speed into constant output speed |
 | [![Finished scale](projects/electronic-scale/images/scale.jpg)](projects/electronic-scale/README.md) [Strain-Gauge Electronic Scale](projects/electronic-scale/README.md) | Wheatstone bridge scale with C++ tare and unit switching |
-| [![Compartment lowered on the metal arm](projects/bioinspired-storage/images/on-arm.jpg)](projects/bioinspired-storage/README.md) [Pelican-Inspired Storage Compartment](projects/bioinspired-storage/README.md) | Compartment modeled on a pelican's gular sac |
+| [![Side view with crank](projects/bioinspired-storage/images/side.jpg)](projects/bioinspired-storage/README.md) [Pelican-Inspired Storage Compartment](projects/bioinspired-storage/README.md) | Compartment modeled on a pelican's gular sac |
 
 ## Modeling and Simulation
 
