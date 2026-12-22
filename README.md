@@ -2,7 +2,7 @@
 
 Mechanical Engineering student with a Bioengineering minor at The Cooper Union (expected May 2028).
 
-[Email](mailto:nora.lynn.gallion@gmail.com)
+[Email](mailto:nora.lynn.gallion@gmail.com) · [LinkedIn](https://www.linkedin.com/in/noragallion/)
 
 ## Research
 
