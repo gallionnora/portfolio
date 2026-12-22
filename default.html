@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+</head>
+<body>
+<header><nav>
+<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<span><a href="https://noralynngallion.wixsite.com/noragallion">Website</a><a href="mailto:nora.lynn.gallion@gmail.com">Email</a></span>
+</nav></header>
+<main>
+{{ content }}
+</main>
+<footer>{{ site.title }} · {{ site.description }}</footer>
+</body>
+</html>
