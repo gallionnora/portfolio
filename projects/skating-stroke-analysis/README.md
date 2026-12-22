@@ -1,6 +1,6 @@
 # Ice Skating Stroke Analysis
 
-EID 326 Biomechanics, Two-person project · Kinovea · Dec 2026
+Two-person project · Kinovea · Nov – Dec 2026
 
 ## Overview
 How do lower-limb kinematics differ between a figure skater and a hockey skater, and what might that suggest about their skating strategies? We compared forward stroking by one athlete from each background.
