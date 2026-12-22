@@ -43,9 +43,11 @@ At the Cooper Union, my coursework in biology, biomechanics and biomaterials, al
 
 ## Skills
 
-- **Experimental:** Instron mechanical testing, digital image correlation, force-plate testing, pressure sensing, sensor integration
-- **Design and fabrication:** iterative design, rapid prototyping, 3D printing, metal machining, FEA
-- **Tools:** ANSYS, SolidWorks, Onshape, Climate Studio
+- **Experimental:** Instron mechanical testing, digital image correlation, force-plate testing, pressure sensing, sensor integration, strain gauge measurement, hardness and tensile testing, kinematic analysis
+- **Design and fabrication:** iterative design, rapid prototyping, 3D printing, metal machining, FEA, laser cutting
+- **Electronics:** Arduino, circuit design and prototyping, soldering
+- **Modeling:** dynamic system modeling
+- **Tools:** ANSYS, SolidWorks, Onshape, Climate Studio, Simulink, Kinovea
 - **Programming:** MATLAB, Python, C++
 
 ## Education
