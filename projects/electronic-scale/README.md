@@ -1,6 +1,6 @@
 # Strain-Gauge Electronic Scale
 
-Team project · C++
+Team project · C++ · Jan – May 2025
 
 ## Overview
 A scale built from strain gauges on an aluminum bar.

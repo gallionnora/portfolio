@@ -1,6 +1,6 @@
 # Flapping-Wing Dynamics Model
 
-Two-person project · MATLAB
+Two-person project · MATLAB · Dec 2025
 
 ## Overview
 A dynamic model of a flapping-wing toy with drag damping.

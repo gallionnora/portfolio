@@ -1,6 +1,6 @@
 # Pelican-Inspired Storage Compartment
 
-Design project
+Design project · Sep – Dec 2024
 
 ## Overview
 A storage compartment inspired by the pelican's gular sac that holds items snugly so they don't jostle. It is lowered from a metal arm mounted in a hard-to-reach place.
