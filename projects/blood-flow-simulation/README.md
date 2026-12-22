@@ -6,9 +6,10 @@ ESC 340 Fluid Mechanics, Team project · Dec 2026
 Arteriovenous fistula (AVF) simulators often use roller pumps, which add unwanted flow fluctuations. We designed, simulated and tested a compliance chamber to smooth them.
 
 ## Model
-![Simulink block diagram of the flow model](images/simulink.jpg)
-
-Simulated roller pump (`Q_RP`) and piston pump (`Q_PP`) input flows are summed into `Q_in`, which passes through a first-order RC transfer function to give `Q_out`.
+<figure class="photo">
+<a href="images/simulink.jpg"><img src="images/simulink.jpg" alt="Simulink block diagram of the flow model"></a>
+<figcaption>Simulated roller pump (<code>Q_RP</code>) and piston pump (<code>Q_PP</code>) input flows are summed into <code>Q_in</code>, which passes through a first-order RC transfer function to give <code>Q_out</code>.</figcaption>
+</figure>
 
 ## Simulation results
 
@@ -22,8 +23,10 @@ Simulated roller pump (`Q_RP`) and piston pump (`Q_PP`) input flows are summed i
 ## Experiment
 We built a rigid chamber from a water bottle and ran a roller pump at 840 mL/min with five different trapped air volumes.
 
-![Compliance chamber and pump test setup](images/flow-setup.jpg)
-*Compliance chamber and pump test setup*
+<figure class="photo">
+<a href="images/flow-setup.jpg"><img src="images/flow-setup.jpg" alt="Compliance chamber and pump test setup"></a>
+<figcaption>Compliance chamber and pump test setup</figcaption>
+</figure>
 
 ## Findings
 - In simulation, the chamber smoothed the roller pump fluctuations while keeping the piston pump pulse

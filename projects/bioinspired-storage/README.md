@@ -13,13 +13,19 @@ The system worked as intended.
 
 ## Photos
 
-![Compartment lowered on the metal arm](images/on-arm.jpg)
-*Compartment lowered on the metal arm*
+<figure class="photo">
+<a href="images/on-arm.jpg"><img src="images/on-arm.jpg" alt="Compartment lowered on the metal arm"></a>
+<figcaption>Compartment lowered on the metal arm</figcaption>
+</figure>
 
-![Roller mechanism and net pouch](images/mechanism.jpg)
-*Roller mechanism and net pouch*
+<figure class="photo">
+<a href="images/mechanism.jpg"><img src="images/mechanism.jpg" alt="Roller mechanism and net pouch"></a>
+<figcaption>Roller mechanism and net pouch</figcaption>
+</figure>
 
-![Side view with crank](images/side.jpg)
-*Side view with crank*
+<figure class="photo">
+<a href="images/side.jpg"><img src="images/side.jpg" alt="Side view with crank"></a>
+<figcaption>Side view with crank</figcaption>
+</figure>
 
 [← Back to portfolio](../../README.md)

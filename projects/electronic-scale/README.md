@@ -15,10 +15,14 @@ Worked for items up to 1 kg.
 
 ## Photos
 
-![Finished scale](images/scale.jpg)
-*Finished scale*
+<figure class="photo">
+<a href="images/scale.jpg"><img src="images/scale.jpg" alt="Finished scale"></a>
+<figcaption>Finished scale</figcaption>
+</figure>
 
-![Wheatstone bridge wiring](images/circuit.jpg)
-*Wheatstone bridge wiring*
+<figure class="photo">
+<a href="images/circuit.jpg"><img src="images/circuit.jpg" alt="Wheatstone bridge wiring"></a>
+<figcaption>Wheatstone bridge wiring</figcaption>
+</figure>
 
 [← Back to portfolio](../../README.md)

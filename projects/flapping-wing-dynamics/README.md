@@ -14,11 +14,15 @@ Laser-cut acrylic, 3D-printed hooks, a wooden dowel and bearings.
 
 ## Photos
 
-![Flapping-wing toy](images/toy.jpg)
-*Flapping-wing toy*
+<figure class="photo">
+<a href="images/toy.jpg"><img src="images/toy.jpg" alt="Flapping-wing toy"></a>
+<figcaption>Flapping-wing toy</figcaption>
+</figure>
 
-![Simulation compared with recorded data](images/results.jpg)
-*Simulation compared with recorded data*
+<figure class="photo">
+<a href="images/results.jpg"><img src="images/results.jpg" alt="Simulation compared with recorded data"></a>
+<figcaption>Simulation compared with recorded data</figcaption>
+</figure>
 
 ## Video
 
