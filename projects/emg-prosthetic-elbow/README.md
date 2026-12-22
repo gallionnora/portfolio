@@ -1,6 +1,6 @@
 # EMG-Controlled Prosthetic Elbow Model
 
-*Two-person project | MATLAB*
+Two-person project · MATLAB
 
 ## Overview
 A model of an electromyography (EMG) sensor controlling a prosthetic elbow.

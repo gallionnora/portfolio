@@ -1,6 +1,6 @@
 # STEP: Sensor Technology for Evaluating Pressure
 
-*IDC Foundation Scholar Project | Sep 2026 – Present | Advisor: Dr. David Wootton*
+IDC Foundation Scholar Project\* · Sep 2026 – Present · Advisor: Dr. David Wootton
 
 ## Goal
 A pressure-sensing insole that measures plantar pressure while walking outdoors, to find which surface conditions disrupt steady walking.

@@ -1,6 +1,6 @@
 # Pressure-Sensing Insole for Clubfoot Braces
 
-*CUBIRD Lab, The Cooper Union | Apr 2026 – Present | Advisor: Dr. Michelle Rosen*
+CUBIRD Lab, The Cooper Union · Apr 2026 – Present · Advisor: Dr. Michelle Rosen
 
 ## Problem
 Parents sometimes remove clubfoot braces when they don't need to, a compliance issue documented in prior clinical research. Brace fit is hard to monitor outside medical supervision.

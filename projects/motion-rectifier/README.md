@@ -1,6 +1,6 @@
 # Physical Motion Rectifier
 
-*Team project*
+Team project
 
 ## Overview
 A machine that converts a variable rotational input speed into a constant output speed using water.

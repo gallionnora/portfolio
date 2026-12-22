@@ -26,3 +26,7 @@ td:first-child a{text-decoration:none}
 td:first-child a::after{content:"";position:absolute;inset:0}
 footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:32px;color:var(--muted);font-size:14px}
 td:first-child img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:12px}
+.plot-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.plot-grid figure{margin:0}
+.plot-grid img{display:block;width:100%}
+.plot-grid figcaption{font-size:14px;color:var(--muted);margin-top:4px}

@@ -1,6 +1,6 @@
 # Ice Skating Stroke Analysis
 
-*Video motion analysis | Kinovea*
+Video motion analysis · Kinovea
 
 ## Overview
 A comparison of stroking technique between a figure skating background (me) and a hockey background.

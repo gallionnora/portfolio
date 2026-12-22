@@ -1,6 +1,6 @@
 # Materials and Mechanics Testing
 
-*Coursework*
+Coursework
 
 ## Aluminum dogbone (team, materials science)
 Made a mold, cast an aluminum dogbone specimen, and ran hardness and tensile tests, including testing on an Instron machine.
