@@ -14,20 +14,20 @@ The finished machine was functional.
 
 ## Photos
 
+<div class="photo-row">
 <figure class="photo">
 <a href="images/machine.jpg"><img src="images/machine.jpg" alt="Finished machine"></a>
 <figcaption>Finished machine</figcaption>
 </figure>
-
 <figure class="photo">
 <a href="images/gears.jpg"><img src="images/gears.jpg" alt="Screw and gear detail"></a>
 <figcaption>Screw and gear detail</figcaption>
 </figure>
-
 <figure class="photo">
 <a href="images/drive.jpg"><img src="images/drive.jpg" alt="Drive side with motor and belt"></a>
 <figcaption>Drive side with motor and belt</figcaption>
 </figure>
+</div>
 
 ## Video
 

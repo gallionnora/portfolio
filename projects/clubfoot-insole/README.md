@@ -18,14 +18,15 @@ Our team won the **$5,000 Rising Star Prize** in the NIBIB and VentureWell DEBUT
 
 ## Photos
 
+<div class="photo-row">
 <figure class="photo">
 <a href="images/insole.jpg"><img src="images/insole.jpg" alt="Instrumented insole"></a>
 <figcaption>Instrumented insole</figcaption>
 </figure>
-
 <figure class="photo">
 <a href="images/brace-test.jpg"><img src="images/brace-test.jpg" alt="Testing with 3D-printed foot and brace"></a>
 <figcaption>Testing with 3D-printed foot and brace</figcaption>
 </figure>
+</div>
 
 [← Back to portfolio](../../README.md)

@@ -12,14 +12,15 @@ A model of an electromyography (EMG) sensor controlling a prosthetic elbow.
 
 ## Photos
 
+<div class="photo-row">
 <figure class="photo">
 <a href="images/model.jpg"><img src="images/model.jpg" alt="Model diagram"></a>
 <figcaption>Model diagram</figcaption>
 </figure>
-
 <figure class="photo">
 <a href="images/emg-signal.jpg"><img src="images/emg-signal.jpg" alt="Modeled prosthetic arm output response"></a>
 <figcaption>Modeled prosthetic arm output response</figcaption>
 </figure>
+</div>
 
 [← Back to portfolio](../../README.md)

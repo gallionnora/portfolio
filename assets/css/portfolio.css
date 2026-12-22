@@ -33,3 +33,7 @@ td:first-child img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;ma
 figure.photo{margin:24px 0;text-align:center}
 figure.photo img{display:block;margin:0 auto;max-width:min(100%,320px);max-height:230px;width:auto;height:auto}
 figure.photo figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.photo-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:16px;margin:24px 0}
+.photo-row figure.photo{flex:0 1 320px;margin:0}
+figure.photo.wide img{max-width:100%;max-height:none;width:100%}
+figure.photo.wide{max-width:720px;margin-left:auto;margin-right:auto}

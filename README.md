@@ -32,7 +32,7 @@ Mechanical Engineering student with a Bioengineering minor at The Cooper Union (
 
 | Project | What it is |
 |---|---|
-| [![Cast aluminum dogbone](projects/materials-testing/images/dogbone.jpg)](projects/materials-testing/README.md) [Materials and Mechanics Testing](projects/materials-testing/README.md) | Cast aluminum dogbone, Instron testing, DIC and force-plate labs |
+| [![Ground reaction force during a countermovement jump](projects/materials-testing/images/jump-card.jpg)](projects/materials-testing/README.md) [Countermovement Jump and Materials Testing](projects/materials-testing/README.md) | Force-plate jump analysis, plus Instron and DIC materials testing |
 | [![Figure skating stroke](projects/skating-stroke-analysis/images/tracking.jpg)](projects/skating-stroke-analysis/README.md) [Ice Skating Stroke Analysis](projects/skating-stroke-analysis/README.md) | Kinovea motion tracking comparing figure skating and hockey backgrounds |
 
 ## Skills

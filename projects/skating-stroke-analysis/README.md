@@ -29,12 +29,12 @@ In this two-skater comparison:
 - Its hip-to-ankle distance was greater and varied more, consistent with the hockey skater's lower, hunched stance
 - The figure skater held the free leg longer after toe-off
 
-<figure class="photo">
+<figure class="photo wide">
 <a href="images/results.jpg"><img src="images/results.jpg" alt="Joint angles relative to toe-off"></a>
 <figcaption>Joint angles relative to toe-off</figcaption>
 </figure>
 
-<figure class="photo">
+<figure class="photo wide">
 <a href="images/angular-velocity.jpg"><img src="images/angular-velocity.jpg" alt="Joint angular velocity relative to toe-off"></a>
 <figcaption>Joint angular velocity relative to toe-off</figcaption>
 </figure>
