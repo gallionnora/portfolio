@@ -8,7 +8,7 @@ Mechanical Engineering student with a Bioengineering minor at The Cooper Union (
 
 I want to help people do more independently through a career in orthopedic and rehabilitation research. Pain or the loss of a limb can change how someone moves and take away everyday opportunities.
 
-At The Cooper Union, my coursework in biology, biomechanics and biomaterials, along with skills in system modeling, iterative design, data processing and electronics, helps me study how the human body interacts with devices and surfaces. I hope to pursue a PhD in biomedical engineering with a concentration in biomechanics, then turn clinical questions about human movement into validated solutions that improve mobility and independence.
+At The Cooper Union, my coursework in biology, biomechanics and biomaterials, along with skills in system modeling, iterative design, data processing and electronics, helps me study how the human body interacts with devices and surfaces. I plan to pursue graduate study in biomedical engineering with a focus on biomechanics, and to turn clinical questions about human movement into validated solutions that improve mobility and independence.
 
 ## Research
 
