@@ -1,6 +1,6 @@
 # AVF Flow Simulation and Compliance Chamber
 
-ESC 340 Fluid Mechanics, Team project · Dec 2026
+Team project · Dec 2026
 
 ## Overview
 Arteriovenous fistula (AVF) simulators often use roller pumps, which add unwanted flow fluctuations. We designed, simulated and tested a compliance chamber to smooth them.
