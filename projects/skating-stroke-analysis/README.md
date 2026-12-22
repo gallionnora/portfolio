@@ -3,7 +3,7 @@
 EID 326 Biomechanics, Two-person project · Kinovea
 
 ## Overview
-How do lower-limb kinematics differ between a figure skater and a hockey skater, and what might that suggest about their skating strategies? We compared forward stroking by one athlete from each background (I was the figure skater).
+How do lower-limb kinematics differ between a figure skater and a hockey skater, and what might that suggest about their skating strategies? We compared forward stroking by one athlete from each background.
 
 ## Method
 - Filmed side and front views of each skater
