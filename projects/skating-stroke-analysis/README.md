@@ -1,28 +1,43 @@
 # Ice Skating Stroke Analysis
 
-Video motion analysis · Kinovea
+EID 326 Biomechanics, with Ev King · Kinovea
 
 ## Overview
-A comparison of stroking technique between a figure skating background (me) and a hockey background.
+How do lower-limb kinematics differ between a figure skater and a hockey skater, and what might that suggest about their skating strategies? We compared forward stroking by one athlete from each background (I was the figure skater).
 
 ## Method
-Used Kinovea to track the angles and positions of anatomical points from side-view video, then compared hip, knee and ankle motion relative to toe-off.
+- Filmed side and front views of each skater
+- Placed markers on the lower limb and tracked them in Kinovea
+- Compared hip, knee and ankle angles, angular velocity and acceleration relative to toe-off, plus hip-to-ankle distance
 
 ![Figure skating stroke](images/tracking.jpg)
 *Figure skating stroke*
 
 ## Results
-In this two-skater comparison, the figure skating stroke showed:
+Range of motion and peak angular velocity (figure vs. hockey):
 
-- More hip and knee extension at toe-off
-- A much higher peak ankle angular velocity (roughly three times the hockey stroke's)
-- Hip and knee staying extended after toe-off, while the hockey skater's flexed again
+- **Hip:** 63° vs. 32°; 387 vs. 323 deg/s
+- **Knee:** 48° vs. 39°; 428 vs. 513 deg/s
+- **Ankle:** 56° vs. 26°; 1300 vs. 432 deg/s
+
+In this two-skater comparison:
+
+- The figure skating stroke had a larger range of motion at all three joints
+- Its velocities peaked in sequence from hip to knee to ankle, while the hockey stroke's did not
+- Its hip-to-ankle distance was greater and varied more, consistent with the hockey skater's lower, hunched stance
+- The figure skater held the free leg longer after toe-off
 
 ![Joint angles relative to toe-off](images/results.jpg)
 *Joint angles relative to toe-off*
 
 ![Joint angular velocity relative to toe-off](images/angular-velocity.jpg)
 *Joint angular velocity relative to toe-off*
+
+## Limitations
+- One skater per background, so the results don't generalize
+- Different experience levels and equipment (owned, sharp skates vs. worn rentals)
+- 2D video of 3D movement, so hip rotation and perspective effects are not captured
+- Kinematics only, with no direct measurement of forces
 
 ## Video
 
