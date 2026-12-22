@@ -1,6 +1,6 @@
 # Concrete Toboggan Frame
 
-Cooper Union Concrete Toboggan Team | Chief Engineer | Apr 2026 – Present
+Cooper Union Concrete Toboggan Team · Chief Engineer · Apr 2026 – Present
 
 ## Overview
 A steel frame for a toboggan with concrete skis, designed for the Great Northern Concrete Toboggan Race in Edmonton, Alberta.
